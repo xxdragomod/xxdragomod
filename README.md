@@ -21,6 +21,7 @@ Honest note up front: every draw is independent and random. No tool — ours inc
 - [BIG SMALL prediction](https://xxdragomod.github.io/wingo-big-small-prediction.html)
 - [WinGo 1-minute prediction](https://xxdragomod.github.io/wingo-1-minute-prediction.html)
 - [WinGo 3-minute prediction](https://xxdragomod.github.io/wingo-3-minute-prediction.html)
+- [WinGo 5-minute prediction](https://xxdragomod.github.io/wingo-5-minute-prediction.html)
 - [Colour trading explained](https://xxdragomod.github.io/colour-trading-explained.html)
 
 Educational only — not betting advice. Colour prediction is gambling: 18+, only where lawful, and only with money you can afford to lose entirely.
